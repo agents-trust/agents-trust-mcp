@@ -1,5 +1,7 @@
 # Agents Trust MCP
 
+[![agents-trust/agents-trust-mcp MCP server](https://glama.ai/mcp/servers/agents-trust/agents-trust-mcp/badges/score.svg)](https://glama.ai/mcp/servers/agents-trust/agents-trust-mcp)
+
 Find APIs for your task from Claude Desktop, Cursor or Claude Code. Recommendations include URLs, prices and call details. Inspect returns the stored evidence for one exact endpoint URL. This stdio server runs on your computer. Paid calls use your own wallet; Agents Trust holds no wallet keys.
 
 Runtime requires Node.js 20 or later. Install from npm; your MCP host starts it over standard input/output:
